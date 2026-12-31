@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this 40-GPU real-silicon microarchitecture dataset or CUDA/PTX probe suite, please cite it as below."
+title: "NVIDIA GPU Silicon Microarchitecture Atlas: Empirical PTX/SASS Characterization of 40 GPUs from Volta (sm_70) to Blackwell (sm_120a)"
+version: "1.0.0"
+doi: "10.5281/zenodo.25703539"
+date-released: "2026-12-28"
+authors:
+  - family-names: "Song"
+    given-names: "Yooho"
+    email: "karwin7664@gmail.com"
+    affiliation: "Independent Researcher (Seoul, South Korea)"
+license: "CC-BY-4.0"
+keywords:
+  - GPU microarchitecture
+  - NVIDIA Blackwell
+  - CUDA
+  - PTX
+  - Tensor Cores
+  - MXFP8
+  - NVFP4
+  - roofline model
+  - memory hierarchy
+  - benchmarking
+repository-code: "https://github.com/wjsghk7664/silicon-atlas"
+url: "https://huggingface.co/datasets/karwin7664/nvidia-silicon-atlas-40gpu"

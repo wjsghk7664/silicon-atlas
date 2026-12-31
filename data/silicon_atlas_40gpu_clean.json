@@ -1,0 +1,3428 @@
+{
+  "dataset_name": "NVIDIA GPU Silicon Microarchitecture Atlas (40 GPUs, sm_70 to sm_120a)",
+  "version": "1.0.0",
+  "date_collected": "2026-12",
+  "author": "Yooho Song (Independent Systems Researcher, Seoul, South Korea)",
+  "license": {
+    "data": "CC-BY-4.0",
+    "code": "MIT"
+  },
+  "count": 40,
+  "gpus": [
+    {
+      "file": "raw_v100_sxm2.json",
+      "name": "Tesla V100-SXM2-16GB",
+      "sm_arch": "sm_70",
+      "die": "GV100",
+      "segment": "DC",
+      "sm_count": 80,
+      "vram_gb": 16.93,
+      "l2_mib": 6.0,
+      "smem_optin_kib": 96,
+      "tdp_w": 200.0,
+      "boost_ghz": 1.508,
+      "pcie_h2d": 12.58,
+      "pcie_d2h": 13.15,
+      "l1_cyc": 48.0,
+      "l2_ca_cyc": 221.5,
+      "dram_ca_cyc": 440.6,
+      "dram_ca_ns": 286.5,
+      "dram_cg_cyc": 216.4,
+      "dram_cg_ns": 140.5,
+      "peak_l2_gbs": 13797.1,
+      "dram_read_gbs": 758.7,
+      "dram_copy_gbs": 680.9,
+      "d2d_gbs": 680.9,
+      "smem_lat_cyc": 32.14,
+      "smem_bw_bc": 90.0,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.81,
+      "fp64": 28.21,
+      "atomic_cyc": 413.6,
+      "tc_full": {
+        "FP16_accF16_m8n8k4": {
+          "f_sm_c": 226.0,
+          "tflops": 27.83,
+          "ghz": 1.541
+        },
+        "FP16_accF32_m8n8k4": {
+          "f_sm_c": 212.0,
+          "tflops": 25.99,
+          "ghz": 1.532
+        }
+      },
+      "memory_movers": {},
+      "ex2_plus_tc_overlap": null,
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": {
+        "peer_dev": 3,
+        "unidir_gbs": 48.3
+      }
+    },
+    {
+      "file": "raw_rtx_2080_ti.json",
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "sm_arch": "sm_75",
+      "die": "TU102",
+      "segment": "Consumer",
+      "sm_count": 68,
+      "vram_gb": 11.36,
+      "l2_mib": 5.5,
+      "smem_optin_kib": 64,
+      "tdp_w": 250.0,
+      "boost_ghz": 1.399,
+      "pcie_h2d": 6.69,
+      "pcie_d2h": 6.61,
+      "l1_cyc": 52.0,
+      "l2_ca_cyc": 240.1,
+      "dram_ca_cyc": 425.0,
+      "dram_ca_ns": 311.6,
+      "dram_cg_cyc": 235.0,
+      "dram_cg_ns": 172.0,
+      "peak_l2_gbs": 12288.0,
+      "dram_read_gbs": 542.4,
+      "dram_copy_gbs": 463.2,
+      "d2d_gbs": 542.2,
+      "smem_lat_cyc": 32.1,
+      "smem_bw_bc": 89.0,
+      "mufu_ex2": 15.89,
+      "mufu_rcp": 15.88,
+      "fp64": 1.99,
+      "atomic_cyc": 439.5,
+      "tc_full": {
+        "FP16_accF16_m16n8k8": {
+          "f_sm_c": 1023.0,
+          "tflops": 93.61,
+          "ghz": 1.346
+        },
+        "FP16_accF32_m16n8k8": {
+          "f_sm_c": 510.0,
+          "tflops": 47.3,
+          "ghz": 1.363
+        },
+        "INT8_m8n8k16": {
+          "f_sm_c": 1392.0,
+          "tflops": 128.0,
+          "ghz": 1.353
+        },
+        "INT4_m8n8k32": {
+          "f_sm_c": 3207.0,
+          "tflops": 294.97,
+          "ghz": 1.353
+        }
+      },
+      "memory_movers": {
+        "ldmatrix_b_per_cyc": 36.9
+      },
+      "ex2_plus_tc_overlap": null,
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_t4.json",
+      "name": "Tesla T4",
+      "sm_arch": "sm_75",
+      "die": "TU104",
+      "segment": "DC",
+      "sm_count": 40,
+      "vram_gb": 15.65,
+      "l2_mib": 4.0,
+      "smem_optin_kib": 64,
+      "tdp_w": 70.0,
+      "boost_ghz": 0.581,
+      "pcie_h2d": 6.27,
+      "pcie_d2h": 6.61,
+      "l1_cyc": 52.0,
+      "l2_ca_cyc": 241.4,
+      "dram_ca_cyc": 323.3,
+      "dram_ca_ns": 552.9,
+      "dram_cg_cyc": 202.3,
+      "dram_cg_ns": 346.0,
+      "peak_l2_gbs": 1673.0,
+      "dram_read_gbs": 267.8,
+      "dram_copy_gbs": 220.1,
+      "d2d_gbs": 220.1,
+      "smem_lat_cyc": 32.05,
+      "smem_bw_bc": 89.0,
+      "mufu_ex2": 15.89,
+      "mufu_rcp": 15.9,
+      "fp64": 1.99,
+      "atomic_cyc": 334.5,
+      "tc_full": {
+        "FP16_accF16_m16n8k8": {
+          "f_sm_c": 1023.0,
+          "tflops": 23.94,
+          "ghz": 0.585
+        },
+        "FP16_accF32_m16n8k8": {
+          "f_sm_c": 1023.0,
+          "tflops": 23.93,
+          "ghz": 0.585
+        },
+        "INT8_m8n8k16": {
+          "f_sm_c": 1390.0,
+          "tflops": 48.98,
+          "ghz": 0.881
+        },
+        "INT4_m8n8k32": {
+          "f_sm_c": 3203.0,
+          "tflops": 112.84,
+          "ghz": 0.881
+        }
+      },
+      "memory_movers": {
+        "ldmatrix_b_per_cyc": 37.0
+      },
+      "ex2_plus_tc_overlap": null,
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_a100_80gb.json",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "sm_arch": "sm_80",
+      "die": "GA100",
+      "segment": "DC",
+      "sm_count": 108,
+      "vram_gb": 85.12,
+      "l2_mib": 40.0,
+      "smem_optin_kib": 163,
+      "tdp_w": 500.0,
+      "boost_ghz": 1.151,
+      "pcie_h2d": 26.8,
+      "pcie_d2h": 24.03,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 302.6,
+      "dram_ca_cyc": 517.2,
+      "dram_ca_ns": 454.0,
+      "dram_cg_cyc": 276.6,
+      "dram_cg_ns": 243.0,
+      "peak_l2_gbs": 13107.2,
+      "dram_read_gbs": 1650.0,
+      "dram_copy_gbs": 1664.4,
+      "d2d_gbs": 1664.4,
+      "smem_lat_cyc": 34.06,
+      "smem_bw_bc": 89.0,
+      "mufu_ex2": 15.65,
+      "mufu_rcp": 15.85,
+      "fp64": 28.11,
+      "atomic_cyc": 492.3,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1819.0,
+          "tflops": 223.87,
+          "ghz": 1.14
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1656.0,
+          "tflops": 203.29,
+          "ghz": 1.137
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1577.0,
+          "tflops": 193.34,
+          "ghz": 1.136
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 788.0,
+          "tflops": 96.67,
+          "ghz": 1.136
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 3313.0,
+          "tflops": 408.09,
+          "ghz": 1.141
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 6306.0,
+          "tflops": 773.37,
+          "ghz": 1.136
+        },
+        "FP64_DMMA_m8n8k4": {
+          "f_sm_c": 128.0,
+          "tflops": 15.71,
+          "ghz": 1.138
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 90.39,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 10.43,
+        "tc_flops_per_cyc_sm": 668.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_a100_40gb.json",
+      "name": "NVIDIA A100-SXM4-40GB",
+      "sm_arch": "sm_80",
+      "die": "GA100",
+      "segment": "DC",
+      "sm_count": 108,
+      "vram_gb": 42.43,
+      "l2_mib": 40.0,
+      "smem_optin_kib": 163,
+      "tdp_w": 400.0,
+      "boost_ghz": 1.088,
+      "pcie_h2d": 21.57,
+      "pcie_d2h": 23.01,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 299.4,
+      "dram_ca_cyc": 527.0,
+      "dram_ca_ns": 481.5,
+      "dram_cg_cyc": 278.1,
+      "dram_cg_ns": 253.5,
+      "peak_l2_gbs": 10082.5,
+      "dram_read_gbs": 1334.9,
+      "dram_copy_gbs": 1350.7,
+      "d2d_gbs": 1350.7,
+      "smem_lat_cyc": 34.06,
+      "smem_bw_bc": 89.0,
+      "mufu_ex2": 15.65,
+      "mufu_rcp": 15.85,
+      "fp64": 28.1,
+      "atomic_cyc": 487.0,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1926.0,
+          "tflops": 227.56,
+          "ghz": 1.094
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1656.0,
+          "tflops": 196.09,
+          "ghz": 1.096
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1576.0,
+          "tflops": 186.18,
+          "ghz": 1.094
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 788.0,
+          "tflops": 93.41,
+          "ghz": 1.097
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 3312.0,
+          "tflops": 392.17,
+          "ghz": 1.096
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 6625.0,
+          "tflops": 781.57,
+          "ghz": 1.092
+        },
+        "FP64_DMMA_m8n8k4": {
+          "f_sm_c": 128.0,
+          "tflops": 15.12,
+          "ghz": 1.096
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 90.38,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 10.43,
+        "tc_flops_per_cyc_sm": 668.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_a6000.json",
+      "name": "NVIDIA RTX A6000",
+      "sm_arch": "sm_86",
+      "die": "GA102",
+      "segment": "WS",
+      "sm_count": 84,
+      "vram_gb": 50.9,
+      "l2_mib": 6.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 300.0,
+      "boost_ghz": 1.781,
+      "pcie_h2d": 24.04,
+      "pcie_d2h": 24.38,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 266.9,
+      "dram_ca_cyc": 560.1,
+      "dram_ca_ns": 311.0,
+      "dram_cg_cyc": 264.0,
+      "dram_cg_ns": 146.5,
+      "peak_l2_gbs": 13559.2,
+      "dram_read_gbs": 701.6,
+      "dram_copy_gbs": 641.2,
+      "d2d_gbs": 680.0,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 87.1,
+      "mufu_ex2": 15.85,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 436.5,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 153.05,
+          "ghz": 1.791
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 153.05,
+          "ghz": 1.792
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 153.05,
+          "ghz": 1.792
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 508.0,
+          "tflops": 76.53,
+          "ghz": 1.793
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2034.0,
+          "tflops": 306.11,
+          "ghz": 1.792
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 4067.0,
+          "tflops": 612.21,
+          "ghz": 1.792
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 82.91,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.76,
+        "tc_flops_per_cyc_sm": 611.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_a40.json",
+      "name": "NVIDIA A40",
+      "sm_arch": "sm_86",
+      "die": "GA102",
+      "segment": "DC",
+      "sm_count": 84,
+      "vram_gb": 50.9,
+      "l2_mib": 6.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 300.0,
+      "boost_ghz": 1.78,
+      "pcie_h2d": 24.63,
+      "pcie_d2h": 18.75,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 267.2,
+      "dram_ca_cyc": 564.7,
+      "dram_ca_ns": 324.5,
+      "dram_cg_cyc": 264.2,
+      "dram_cg_ns": 152.0,
+      "peak_l2_gbs": 12684.4,
+      "dram_read_gbs": 667.5,
+      "dram_copy_gbs": 610.5,
+      "d2d_gbs": 649.4,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 87.1,
+      "mufu_ex2": 15.85,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 427.3,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 148.3,
+          "ghz": 1.735
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 148.3,
+          "ghz": 1.736
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 148.3,
+          "ghz": 1.736
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 508.0,
+          "tflops": 74.15,
+          "ghz": 1.738
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2034.0,
+          "tflops": 296.61,
+          "ghz": 1.736
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 4067.0,
+          "tflops": 593.21,
+          "ghz": 1.736
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 85.96,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.76,
+        "tc_flops_per_cyc_sm": 611.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_a10.json",
+      "name": "NVIDIA A10",
+      "sm_arch": "sm_86",
+      "die": "GA102",
+      "segment": "DC",
+      "sm_count": 72,
+      "vram_gb": 23.71,
+      "l2_mib": 6.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 150.0,
+      "boost_ghz": 1.631,
+      "pcie_h2d": 25.22,
+      "pcie_d2h": 26.32,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 417.6,
+      "dram_ca_cyc": 599.0,
+      "dram_ca_ns": 353.5,
+      "dram_cg_cyc": 264.5,
+      "dram_cg_ns": 156.0,
+      "peak_l2_gbs": 7489.8,
+      "dram_read_gbs": 515.9,
+      "dram_copy_gbs": 475.3,
+      "d2d_gbs": 475.3,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 87.1,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 441.1,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 122.88,
+          "ghz": 1.678
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1016.0,
+          "tflops": 121.66,
+          "ghz": 1.663
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1016.0,
+          "tflops": 122.47,
+          "ghz": 1.674
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 511.0,
+          "tflops": 62.06,
+          "ghz": 1.687
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2032.0,
+          "tflops": 240.16,
+          "ghz": 1.641
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 4064.0,
+          "tflops": 489.89,
+          "ghz": 1.674
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 104.45,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.76,
+        "tc_flops_per_cyc_sm": 611.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_a5000.json",
+      "name": "NVIDIA RTX A5000",
+      "sm_arch": "sm_86",
+      "die": "GA102",
+      "segment": "WS",
+      "sm_count": 64,
+      "vram_gb": 25.28,
+      "l2_mib": 6.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 230.0,
+      "boost_ghz": 1.958,
+      "pcie_h2d": 12.31,
+      "pcie_d2h": 13.15,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 263.9,
+      "dram_ca_cyc": 541.6,
+      "dram_ca_ns": 319.5,
+      "dram_cg_cyc": 261.1,
+      "dram_cg_ns": 154.0,
+      "peak_l2_gbs": 13107.2,
+      "dram_read_gbs": 710.7,
+      "dram_copy_gbs": 638.6,
+      "d2d_gbs": 680.5,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 87.1,
+      "mufu_ex2": 15.85,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 420.9,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 109.23,
+          "ghz": 1.678
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 109.23,
+          "ghz": 1.679
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 109.59,
+          "ghz": 1.684
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 508.0,
+          "tflops": 54.8,
+          "ghz": 1.686
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2033.0,
+          "tflops": 219.18,
+          "ghz": 1.684
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 4066.0,
+          "tflops": 436.91,
+          "ghz": 1.679
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 79.39,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.76,
+        "tc_flops_per_cyc_sm": 611.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_a4000.json",
+      "name": "NVIDIA RTX A4000",
+      "sm_arch": "sm_86",
+      "die": "GA104",
+      "segment": "WS",
+      "sm_count": 48,
+      "vram_gb": 16.75,
+      "l2_mib": 4.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 140.0,
+      "boost_ghz": 1.959,
+      "pcie_h2d": 13.16,
+      "pcie_d2h": 13.17,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 247.8,
+      "dram_ca_cyc": 527.2,
+      "dram_ca_ns": 337.5,
+      "dram_cg_cyc": 244.6,
+      "dram_cg_ns": 157.0,
+      "peak_l2_gbs": 12557.8,
+      "dram_read_gbs": 408.7,
+      "dram_copy_gbs": 362.5,
+      "d2d_gbs": 389.3,
+      "smem_lat_cyc": 34.06,
+      "smem_bw_bc": 87.1,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 406.3,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 75.85,
+          "ghz": 1.553
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 75.85,
+          "ghz": 1.553
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 75.62,
+          "ghz": 1.549
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 508.0,
+          "tflops": 37.81,
+          "ghz": 1.55
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2035.0,
+          "tflops": 151.7,
+          "ghz": 1.553
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 4069.0,
+          "tflops": 303.41,
+          "ghz": 1.553
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 69.85,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.76,
+        "tc_flops_per_cyc_sm": 611.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_3090.json",
+      "name": "NVIDIA GeForce RTX 3090",
+      "sm_arch": "sm_86",
+      "die": "GA102",
+      "segment": "Consumer",
+      "sm_count": 82,
+      "vram_gb": 25.56,
+      "l2_mib": 6.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 370.0,
+      "boost_ghz": 2.175,
+      "pcie_h2d": 13.11,
+      "pcie_d2h": 12.81,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 264.8,
+      "dram_ca_cyc": 512.6,
+      "dram_ca_ns": 292.0,
+      "dram_cg_cyc": 261.5,
+      "dram_cg_ns": 149.0,
+      "peak_l2_gbs": 14597.3,
+      "dram_read_gbs": 887.1,
+      "dram_copy_gbs": 790.6,
+      "d2d_gbs": 842.2,
+      "smem_lat_cyc": 34.06,
+      "smem_bw_bc": 87.1,
+      "mufu_ex2": 15.85,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 427.5,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 146.29,
+          "ghz": 1.753
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 73.53,
+          "ghz": 1.753
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 73.53,
+          "ghz": 1.754
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 36.76,
+          "ghz": 1.753
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2033.0,
+          "tflops": 291.56,
+          "ghz": 1.749
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 4067.0,
+          "tflops": 585.14,
+          "ghz": 1.755
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 88.61,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.59,
+        "tc_flops_per_cyc_sm": 466.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_3080_ti.json",
+      "name": "NVIDIA GeForce RTX 3080 Ti",
+      "sm_arch": "sm_86",
+      "die": "GA102",
+      "segment": "Consumer",
+      "sm_count": 80,
+      "vram_gb": 12.49,
+      "l2_mib": 6.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 350.0,
+      "boost_ghz": 1.96,
+      "pcie_h2d": 12.93,
+      "pcie_d2h": 13.14,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 252.4,
+      "dram_ca_cyc": 499.7,
+      "dram_ca_ns": 292.0,
+      "dram_cg_cyc": 249.2,
+      "dram_cg_ns": 145.5,
+      "peak_l2_gbs": 15728.6,
+      "dram_read_gbs": 864.1,
+      "dram_copy_gbs": 774.4,
+      "d2d_gbs": 823.1,
+      "smem_lat_cyc": 34.06,
+      "smem_bw_bc": 87.1,
+      "mufu_ex2": 15.85,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 445.3,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 136.53,
+          "ghz": 1.677
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 69.66,
+          "ghz": 1.701
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 69.54,
+          "ghz": 1.698
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 34.83,
+          "ghz": 1.703
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2035.0,
+          "tflops": 273.07,
+          "ghz": 1.677
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 4070.0,
+          "tflops": 547.96,
+          "ghz": 1.683
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 79.24,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.57,
+        "tc_flops_per_cyc_sm": 466.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_3080.json",
+      "name": "NVIDIA GeForce RTX 3080",
+      "sm_arch": "sm_86",
+      "die": "GA102",
+      "segment": "Consumer",
+      "sm_count": 68,
+      "vram_gb": 10.36,
+      "l2_mib": 5.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 320.0,
+      "boost_ghz": 1.959,
+      "pcie_h2d": 22.88,
+      "pcie_d2h": 22.7,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 253.2,
+      "dram_ca_cyc": 484.6,
+      "dram_ca_ns": 283.0,
+      "dram_cg_cyc": 248.2,
+      "dram_cg_ns": 145.5,
+      "peak_l2_gbs": 12288.0,
+      "dram_read_gbs": 724.9,
+      "dram_copy_gbs": 677.8,
+      "d2d_gbs": 686.0,
+      "smem_lat_cyc": 34.06,
+      "smem_bw_bc": 87.1,
+      "mufu_ex2": 15.85,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 429.7,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 118.02,
+          "ghz": 1.706
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 59.51,
+          "ghz": 1.71
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 59.51,
+          "ghz": 1.71
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 29.71,
+          "ghz": 1.709
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2034.0,
+          "tflops": 236.04,
+          "ghz": 1.706
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 4069.0,
+          "tflops": 472.08,
+          "ghz": 1.706
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 75.8,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.34,
+        "tc_flops_per_cyc_sm": 458.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_3070.json",
+      "name": "NVIDIA GeForce RTX 3070",
+      "sm_arch": "sm_86",
+      "die": "GA104",
+      "segment": "Consumer",
+      "sm_count": 46,
+      "vram_gb": 8.22,
+      "l2_mib": 4.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 240.0,
+      "boost_ghz": 1.959,
+      "pcie_h2d": 11.03,
+      "pcie_d2h": 10.79,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 247.8,
+      "dram_ca_cyc": 538.3,
+      "dram_ca_ns": 304.0,
+      "dram_cg_cyc": 244.1,
+      "dram_cg_ns": 138.0,
+      "peak_l2_gbs": 15123.7,
+      "dram_read_gbs": 418.0,
+      "dram_copy_gbs": 403.6,
+      "d2d_gbs": 403.8,
+      "smem_lat_cyc": 34.06,
+      "smem_bw_bc": 87.1,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 414.3,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 82.06,
+          "ghz": 1.753
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 41.61,
+          "ghz": 1.768
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 41.61,
+          "ghz": 1.769
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 20.81,
+          "ghz": 1.768
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2035.0,
+          "tflops": 164.13,
+          "ghz": 1.754
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 4069.0,
+          "tflops": 329.4,
+          "ghz": 1.76
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 86.08,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.46,
+        "tc_flops_per_cyc_sm": 462.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_3060_ti.json",
+      "name": "NVIDIA GeForce RTX 3060 Ti",
+      "sm_arch": "sm_86",
+      "die": "GA104",
+      "segment": "Consumer",
+      "sm_count": 38,
+      "vram_gb": 8.24,
+      "l2_mib": 3.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 200.0,
+      "boost_ghz": 1.781,
+      "pcie_h2d": 12.46,
+      "pcie_d2h": 11.44,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 245.1,
+      "dram_ca_cyc": 522.7,
+      "dram_ca_ns": 314.0,
+      "dram_cg_cyc": 240.9,
+      "dram_cg_ns": 144.5,
+      "peak_l2_gbs": 7943.8,
+      "dram_read_gbs": 424.4,
+      "dram_copy_gbs": 410.2,
+      "d2d_gbs": 414.0,
+      "smem_lat_cyc": 34.06,
+      "smem_bw_bc": 87.1,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 413.0,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 64.0,
+          "ghz": 1.655
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 32.32,
+          "ghz": 1.662
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 32.32,
+          "ghz": 1.663
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 16.16,
+          "ghz": 1.662
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2035.0,
+          "tflops": 128.0,
+          "ghz": 1.656
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 4070.0,
+          "tflops": 256.0,
+          "ghz": 1.655
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 102.89,
+        "ldmatrix_x4_b_per_cyc": 35.2
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.32,
+        "tc_flops_per_cyc_sm": 459.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_3060_v2.json",
+      "name": "NVIDIA GeForce RTX 3060",
+      "sm_arch": "sm_86",
+      "die": "GA106",
+      "segment": "Consumer",
+      "sm_count": 28,
+      "vram_gb": 12.88,
+      "l2_mib": 2.25,
+      "smem_optin_kib": 99,
+      "tdp_w": 170.0,
+      "boost_ghz": 1.959,
+      "pcie_h2d": 12.85,
+      "pcie_d2h": 11.76,
+      "l1_cyc": 50.0,
+      "l2_ca_cyc": 468.1,
+      "dram_ca_cyc": 511.8,
+      "dram_ca_ns": 288.0,
+      "dram_cg_cyc": 500.9,
+      "dram_cg_ns": 282.0,
+      "peak_l2_gbs": 2891.3,
+      "dram_read_gbs": 339.2,
+      "dram_copy_gbs": 287.1,
+      "d2d_gbs": 291.4,
+      "smem_lat_cyc": 34.12,
+      "smem_bw_bc": 87.1,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 387.6,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 50.48,
+          "ghz": 1.772
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 25.42,
+          "ghz": 1.774
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 25.46,
+          "ghz": 1.777
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 12.71,
+          "ghz": 1.776
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2035.0,
+          "tflops": 100.96,
+          "ghz": 1.772
+        },
+        "INT4_m16n8k64": {
+          "f_sm_c": 4070.0,
+          "tflops": 201.92,
+          "ghz": 1.772
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 74.21,
+        "ldmatrix_x4_b_per_cyc": 35.3
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.53,
+        "tc_flops_per_cyc_sm": 466.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_l40s.json",
+      "name": "NVIDIA L40S",
+      "sm_arch": "sm_89",
+      "die": "AD102",
+      "segment": "DC",
+      "sm_count": 142,
+      "vram_gb": 47.72,
+      "l2_mib": 96.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 350.0,
+      "boost_ghz": 2.447,
+      "pcie_h2d": 24.95,
+      "pcie_d2h": 26.26,
+      "l1_cyc": 51.0,
+      "l2_ca_cyc": 289.3,
+      "dram_ca_cyc": 573.8,
+      "dram_ca_ns": 227.5,
+      "dram_cg_cyc": 287.6,
+      "dram_cg_ns": 114.0,
+      "peak_l2_gbs": 17561.6,
+      "dram_read_gbs": 778.9,
+      "dram_copy_gbs": 613.9,
+      "d2d_gbs": 613.9,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 86.2,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 496.6,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 356.39,
+          "ghz": 2.467
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 349.54,
+          "ghz": 2.42
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 354.65,
+          "ghz": 2.457
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 508.0,
+          "tflops": 179.96,
+          "ghz": 2.493
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2032.0,
+          "tflops": 723.42,
+          "ghz": 2.507
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2015.0,
+          "tflops": 712.78,
+          "ghz": 2.492
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 2045.0,
+          "tflops": 709.31,
+          "ghz": 2.442
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 87.89,
+        "ldmatrix_x4_b_per_cyc": 34.6
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.75,
+        "tc_flops_per_cyc_sm": 611.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_6000_ada.json",
+      "name": "NVIDIA RTX 6000 Ada Generation",
+      "sm_arch": "sm_89",
+      "die": "AD102",
+      "segment": "WS",
+      "sm_count": 142,
+      "vram_gb": 50.9,
+      "l2_mib": 96.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 300.0,
+      "boost_ghz": 2.797,
+      "pcie_h2d": 26.83,
+      "pcie_d2h": 26.35,
+      "l1_cyc": 51.0,
+      "l2_ca_cyc": 304.9,
+      "dram_ca_cyc": 482.2,
+      "dram_ca_ns": 192.0,
+      "dram_cg_cyc": 299.5,
+      "dram_cg_ns": 119.5,
+      "peak_l2_gbs": 26214.4,
+      "dram_read_gbs": 908.6,
+      "dram_copy_gbs": 769.1,
+      "d2d_gbs": 802.8,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 86.2,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 499.5,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 356.39,
+          "ghz": 2.468
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1016.0,
+          "tflops": 356.39,
+          "ghz": 2.47
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1016.0,
+          "tflops": 352.93,
+          "ghz": 2.445
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 508.0,
+          "tflops": 178.2,
+          "ghz": 2.469
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2033.0,
+          "tflops": 712.78,
+          "ghz": 2.469
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2013.0,
+          "tflops": 705.86,
+          "ghz": 2.469
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 2044.0,
+          "tflops": 716.3,
+          "ghz": 2.467
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 102.02,
+        "ldmatrix_x4_b_per_cyc": 34.6
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.75,
+        "tc_flops_per_cyc_sm": 611.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_5000_ada.json",
+      "name": "NVIDIA RTX 5000 Ada Generation",
+      "sm_arch": "sm_89",
+      "die": "AD102",
+      "segment": "WS",
+      "sm_count": 100,
+      "vram_gb": 33.8,
+      "l2_mib": 64.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 250.0,
+      "boost_ghz": 2.548,
+      "pcie_h2d": 24.92,
+      "pcie_d2h": 26.29,
+      "l1_cyc": 51.0,
+      "l2_ca_cyc": 289.7,
+      "dram_ca_cyc": 540.8,
+      "dram_ca_ns": 212.1,
+      "dram_cg_cyc": 286.1,
+      "dram_cg_ns": 112.2,
+      "peak_l2_gbs": 29641.7,
+      "dram_read_gbs": 545.6,
+      "dram_copy_gbs": 460.3,
+      "d2d_gbs": 485.5,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 86.2,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 501.4,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 255.36,
+          "ghz": 2.51
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 256.36,
+          "ghz": 2.52
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 255.12,
+          "ghz": 2.507
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 509.0,
+          "tflops": 128.08,
+          "ghz": 2.518
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2035.0,
+          "tflops": 512.24,
+          "ghz": 2.517
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2015.0,
+          "tflops": 509.69,
+          "ghz": 2.529
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 517.17,
+          "ghz": 2.527
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 86.21,
+        "ldmatrix_x4_b_per_cyc": 34.6
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.76,
+        "tc_flops_per_cyc_sm": 611.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_l4.json",
+      "name": "NVIDIA L4",
+      "sm_arch": "sm_89",
+      "die": "AD104",
+      "segment": "DC",
+      "sm_count": 58,
+      "vram_gb": 23.75,
+      "l2_mib": 48.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 72.0,
+      "boost_ghz": 2.176,
+      "pcie_h2d": 12.24,
+      "pcie_d2h": 13.17,
+      "l1_cyc": 51.0,
+      "l2_ca_cyc": 279.6,
+      "dram_ca_cyc": 584.2,
+      "dram_ca_ns": 286.5,
+      "dram_cg_cyc": 276.1,
+      "dram_cg_ns": 135.5,
+      "peak_l2_gbs": 13162.0,
+      "dram_read_gbs": 269.6,
+      "dram_copy_gbs": 216.2,
+      "d2d_gbs": 232.3,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 86.2,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 477.9,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 119.26,
+          "ghz": 2.021
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 119.26,
+          "ghz": 2.021
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 119.26,
+          "ghz": 2.021
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 509.0,
+          "tflops": 59.87,
+          "ghz": 2.029
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2035.0,
+          "tflops": 239.48,
+          "ghz": 2.029
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2015.0,
+          "tflops": 236.62,
+          "ghz": 2.024
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 2047.0,
+          "tflops": 240.45,
+          "ghz": 2.026
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 80.97,
+        "ldmatrix_x4_b_per_cyc": 34.6
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.76,
+        "tc_flops_per_cyc_sm": 611.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_4090.json",
+      "name": "NVIDIA GeForce RTX 4090",
+      "sm_arch": "sm_89",
+      "die": "AD102",
+      "segment": "Consumer",
+      "sm_count": 128,
+      "vram_gb": 25.28,
+      "l2_mib": 72.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 450.0,
+      "boost_ghz": 2.797,
+      "pcie_h2d": 25.65,
+      "pcie_d2h": 25.95,
+      "l1_cyc": 51.0,
+      "l2_ca_cyc": 306.6,
+      "dram_ca_cyc": 513.4,
+      "dram_ca_ns": 203.5,
+      "dram_cg_cyc": 302.5,
+      "dram_cg_ns": 120.0,
+      "peak_l2_gbs": 21788.6,
+      "dram_read_gbs": 918.6,
+      "dram_copy_gbs": 847.9,
+      "d2d_gbs": 920.1,
+      "smem_lat_cyc": 34.08,
+      "smem_bw_bc": 86.2,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 493.9,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 324.44,
+          "ghz": 2.492
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 165.08,
+          "ghz": 2.52
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 165.08,
+          "ghz": 2.52
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 82.54,
+          "ghz": 2.52
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2033.0,
+          "tflops": 652.1,
+          "ghz": 2.506
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2015.0,
+          "tflops": 648.87,
+          "ghz": 2.516
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1023.0,
+          "tflops": 330.16,
+          "ghz": 2.52
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 121.12,
+        "ldmatrix_x4_b_per_cyc": 34.6
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.47,
+        "tc_flops_per_cyc_sm": 462.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_4080_s.json",
+      "name": "NVIDIA GeForce RTX 4080 SUPER",
+      "sm_arch": "sm_89",
+      "die": "AD103",
+      "segment": "Consumer",
+      "sm_count": 80,
+      "vram_gb": 16.72,
+      "l2_mib": 64.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 320.0,
+      "boost_ghz": 2.449,
+      "pcie_h2d": 11.92,
+      "pcie_d2h": 13.13,
+      "l1_cyc": 51.0,
+      "l2_ca_cyc": 308.1,
+      "dram_ca_cyc": 511.1,
+      "dram_ca_ns": 224.0,
+      "dram_cg_cyc": 304.6,
+      "dram_cg_ns": 133.5,
+      "peak_l2_gbs": 15787.8,
+      "dram_read_gbs": 714.0,
+      "dram_copy_gbs": 569.6,
+      "d2d_gbs": 625.5,
+      "smem_lat_cyc": 34.08,
+      "smem_bw_bc": 86.2,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 473.7,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 185.34,
+          "ghz": 2.277
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 93.3,
+          "ghz": 2.279
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 93.09,
+          "ghz": 2.276
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 46.65,
+          "ghz": 2.279
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2034.0,
+          "tflops": 372.36,
+          "ghz": 2.288
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2014.0,
+          "tflops": 367.35,
+          "ghz": 2.28
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1021.0,
+          "tflops": 186.18,
+          "ghz": 2.278
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 104.89,
+        "ldmatrix_x4_b_per_cyc": 34.6
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.56,
+        "tc_flops_per_cyc_sm": 466.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_4070s_ti.json",
+      "name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "sm_arch": "sm_89",
+      "die": "AD103",
+      "segment": "Consumer",
+      "sm_count": 66,
+      "vram_gb": 16.75,
+      "l2_mib": 48.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 285.0,
+      "boost_ghz": 2.797,
+      "pcie_h2d": 13.38,
+      "pcie_d2h": 13.22,
+      "l1_cyc": 51.0,
+      "l2_ca_cyc": 288.4,
+      "dram_ca_cyc": 552.4,
+      "dram_ca_ns": 208.0,
+      "dram_cg_cyc": 283.7,
+      "dram_cg_ns": 107.0,
+      "peak_l2_gbs": 21845.3,
+      "dram_read_gbs": 641.9,
+      "dram_copy_gbs": 551.8,
+      "d2d_gbs": 615.6,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 86.2,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 491.2,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 176.0,
+          "ghz": 2.621
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 89.16,
+          "ghz": 2.639
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 89.16,
+          "ghz": 2.642
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 44.82,
+          "ghz": 2.653
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2035.0,
+          "tflops": 352.0,
+          "ghz": 2.621
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2015.0,
+          "tflops": 348.37,
+          "ghz": 2.619
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1022.0,
+          "tflops": 178.32,
+          "ghz": 2.645
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 81.16,
+        "ldmatrix_x4_b_per_cyc": 34.6
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.56,
+        "tc_flops_per_cyc_sm": 466.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_4070_ti.json",
+      "name": "NVIDIA GeForce RTX 4070 Ti",
+      "sm_arch": "sm_89",
+      "die": "AD104",
+      "segment": "Consumer",
+      "sm_count": 60,
+      "vram_gb": 12.54,
+      "l2_mib": 48.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 285.0,
+      "boost_ghz": 2.798,
+      "pcie_h2d": 13.46,
+      "pcie_d2h": 13.22,
+      "l1_cyc": 51.0,
+      "l2_ca_cyc": 294.0,
+      "dram_ca_cyc": 566.7,
+      "dram_ca_ns": 215.0,
+      "dram_cg_cyc": 290.9,
+      "dram_cg_ns": 110.0,
+      "peak_l2_gbs": 18342.4,
+      "dram_read_gbs": 490.1,
+      "dram_copy_gbs": 400.4,
+      "d2d_gbs": 431.8,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 86.2,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 476.4,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1017.0,
+          "tflops": 160.84,
+          "ghz": 2.635
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 80.84,
+          "ghz": 2.633
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 81.06,
+          "ghz": 2.64
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 40.53,
+          "ghz": 2.64
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2035.0,
+          "tflops": 321.68,
+          "ghz": 2.635
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2015.0,
+          "tflops": 318.34,
+          "ghz": 2.633
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1024.0,
+          "tflops": 161.68,
+          "ghz": 2.633
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 102.23,
+        "ldmatrix_x4_b_per_cyc": 34.6
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.58,
+        "tc_flops_per_cyc_sm": 466.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_4070.json",
+      "name": "NVIDIA GeForce RTX 4070",
+      "sm_arch": "sm_89",
+      "die": "AD104",
+      "segment": "Consumer",
+      "sm_count": 46,
+      "vram_gb": 12.5,
+      "l2_mib": 36.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 200.0,
+      "boost_ghz": 2.795,
+      "pcie_h2d": 12.39,
+      "pcie_d2h": 10.55,
+      "l1_cyc": 51.0,
+      "l2_ca_cyc": 288.6,
+      "dram_ca_cyc": 564.0,
+      "dram_ca_ns": 226.5,
+      "dram_cg_cyc": 283.9,
+      "dram_cg_ns": 114.0,
+      "peak_l2_gbs": 10347.8,
+      "dram_read_gbs": 478.8,
+      "dram_copy_gbs": 414.1,
+      "d2d_gbs": 457.0,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 86.2,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 495.4,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 114.89,
+          "ghz": 2.455
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 58.44,
+          "ghz": 2.482
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 58.44,
+          "ghz": 2.482
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 29.29,
+          "ghz": 2.488
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2035.0,
+          "tflops": 230.9,
+          "ghz": 2.467
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2015.0,
+          "tflops": 228.66,
+          "ghz": 2.467
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1022.0,
+          "tflops": 116.88,
+          "ghz": 2.487
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 96.89,
+        "ldmatrix_x4_b_per_cyc": 34.6
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.33,
+        "tc_flops_per_cyc_sm": 458.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_4060_ti_16.json",
+      "name": "NVIDIA GeForce RTX 4060 Ti",
+      "sm_arch": "sm_89",
+      "die": "AD106",
+      "segment": "Consumer",
+      "sm_count": 34,
+      "vram_gb": 16.72,
+      "l2_mib": 32.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 165.0,
+      "boost_ghz": 2.795,
+      "pcie_h2d": 13.01,
+      "pcie_d2h": 13.22,
+      "l1_cyc": 51.0,
+      "l2_ca_cyc": 283.2,
+      "dram_ca_cyc": 582.6,
+      "dram_ca_ns": 229.5,
+      "dram_cg_cyc": 280.2,
+      "dram_cg_ns": 110.5,
+      "peak_l2_gbs": 7489.8,
+      "dram_read_gbs": 280.9,
+      "dram_copy_gbs": 246.4,
+      "d2d_gbs": 247.1,
+      "smem_lat_cyc": 34.07,
+      "smem_bw_bc": 86.2,
+      "mufu_ex2": 15.86,
+      "mufu_rcp": 15.86,
+      "fp64": 1.99,
+      "atomic_cyc": 460.2,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1018.0,
+          "tflops": 87.48,
+          "ghz": 2.529
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 44.07,
+          "ghz": 2.533
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 44.07,
+          "ghz": 2.533
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 22.04,
+          "ghz": 2.533
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2035.0,
+          "tflops": 174.95,
+          "ghz": 2.529
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2015.0,
+          "tflops": 174.08,
+          "ghz": 2.541
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1022.0,
+          "tflops": 87.92,
+          "ghz": 2.531
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 108.25,
+        "ldmatrix_x4_b_per_cyc": 34.6
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 12.33,
+        "tc_flops_per_cyc_sm": 458.0
+      },
+      "tensormap_replace_cyc": null,
+      "pdl_chaining": null,
+      "tma_store_gbs": null,
+      "tma_reduce_gbs": null,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_h200.json",
+      "name": "NVIDIA H200",
+      "sm_arch": "sm_90a",
+      "die": "GH100",
+      "segment": "DC",
+      "sm_count": 132,
+      "vram_gb": 150.12,
+      "l2_mib": 60.0,
+      "smem_optin_kib": 227,
+      "tdp_w": 700.0,
+      "boost_ghz": 1.981,
+      "pcie_h2d": 55.26,
+      "pcie_d2h": 38.37,
+      "l1_cyc": 54.0,
+      "l2_ca_cyc": 383.9,
+      "dram_ca_cyc": 678.4,
+      "dram_ca_ns": 342.6,
+      "dram_cg_cyc": 281.2,
+      "dram_cg_ns": 142.0,
+      "peak_l2_gbs": 22982.5,
+      "dram_read_gbs": 4678.5,
+      "dram_copy_gbs": 3979.7,
+      "d2d_gbs": 3979.7,
+      "smem_lat_cyc": 39.04,
+      "smem_bw_bc": 93.0,
+      "mufu_ex2": 15.88,
+      "mufu_rcp": 15.98,
+      "fp64": 37.25,
+      "atomic_cyc": 570.0,
+      "tc_full": {
+        "WGMMA_FP16_accF32_SS": {
+          "f_sm_c": 3273.0,
+          "tflops": 760.2,
+          "ghz": 1.759
+        },
+        "WGMMA_FP16_accF16_SS": {
+          "f_sm_c": 4092.0,
+          "tflops": 940.2,
+          "ghz": 1.74
+        },
+        "WGMMA_FP16_accF32_RS": {
+          "f_sm_c": 4091.0,
+          "tflops": 930.5,
+          "ghz": 1.723
+        },
+        "WGMMA_BF16_accF32_SS": {
+          "f_sm_c": 2968.0,
+          "tflops": 693.6,
+          "ghz": 1.771
+        },
+        "WGMMA_FP8_accF32_SS": {
+          "f_sm_c": 8182.0,
+          "tflops": 1844.2,
+          "ghz": 1.708
+        },
+        "WGMMA_FP8_accF16_SS": {
+          "f_sm_c": 8181.0,
+          "tflops": 1880.9,
+          "ghz": 1.742
+        }
+      },
+      "memory_movers": {
+        "ldmatrix_x4_b_per_cyc": 35.2,
+        "stmatrix_x4_trans_b_per_cyc": 53.6,
+        "setmaxnreg_dec_cyc": 60,
+        "setmaxnreg_inc_cyc": 48
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.1,
+        "wgmma_flops_per_cyc_sm": 2843.0
+      },
+      "tensormap_replace_cyc": 302.8,
+      "pdl_chaining": {
+        "normal_gap_ns": 2368,
+        "normal_total_ns": 3488,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": -480,
+        "pdl_total_ns": 1440
+      },
+      "tma_store_gbs": 3172.7,
+      "tma_reduce_gbs": 2739.6,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_h100.json",
+      "name": "NVIDIA H100 80GB HBM3",
+      "sm_arch": "sm_90a",
+      "die": "GH100",
+      "segment": "DC",
+      "sm_count": 132,
+      "vram_gb": 85.03,
+      "l2_mib": 50.0,
+      "smem_optin_kib": 227,
+      "tdp_w": 700.0,
+      "boost_ghz": 1.981,
+      "pcie_h2d": 55.11,
+      "pcie_d2h": 35.98,
+      "l1_cyc": 54.0,
+      "l2_ca_cyc": 391.6,
+      "dram_ca_cyc": 685.3,
+      "dram_ca_ns": 346.1,
+      "dram_cg_cyc": 289.5,
+      "dram_cg_ns": 146.2,
+      "peak_l2_gbs": 23003.5,
+      "dram_read_gbs": 3158.2,
+      "dram_copy_gbs": 2864.7,
+      "d2d_gbs": 2864.7,
+      "smem_lat_cyc": 39.04,
+      "smem_bw_bc": 93.0,
+      "mufu_ex2": 15.88,
+      "mufu_rcp": 15.98,
+      "fp64": 37.24,
+      "atomic_cyc": 559.1,
+      "tc_full": {
+        "WGMMA_FP16_accF32_SS": {
+          "f_sm_c": 3274.0,
+          "tflops": 753.1,
+          "ghz": 1.743
+        },
+        "WGMMA_FP16_accF16_SS": {
+          "f_sm_c": 4092.0,
+          "tflops": 933.1,
+          "ghz": 1.727
+        },
+        "WGMMA_FP16_accF32_RS": {
+          "f_sm_c": 4092.0,
+          "tflops": 923.0,
+          "ghz": 1.709
+        },
+        "WGMMA_BF16_accF32_SS": {
+          "f_sm_c": 2894.0,
+          "tflops": 674.9,
+          "ghz": 1.767
+        },
+        "WGMMA_FP8_accF32_SS": {
+          "f_sm_c": 8183.0,
+          "tflops": 1826.1,
+          "ghz": 1.69
+        },
+        "WGMMA_FP8_accF16_SS": {
+          "f_sm_c": 8182.0,
+          "tflops": 1861.7,
+          "ghz": 1.724
+        }
+      },
+      "memory_movers": {
+        "ldmatrix_x4_b_per_cyc": 35.2,
+        "stmatrix_x4_trans_b_per_cyc": 53.6,
+        "setmaxnreg_dec_cyc": 60,
+        "setmaxnreg_inc_cyc": 48
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 10.87,
+        "wgmma_flops_per_cyc_sm": 2782.0
+      },
+      "tensormap_replace_cyc": 304.0,
+      "pdl_chaining": {
+        "normal_gap_ns": 1888,
+        "normal_total_ns": 3040,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": -480,
+        "pdl_total_ns": 1792
+      },
+      "tma_store_gbs": 2693.8,
+      "tma_reduce_gbs": 2292.0,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "b200_atlas_raw.json+p2+p3",
+      "name": "NVIDIA B200",
+      "sm_arch": "sm_100a",
+      "die": "GB100",
+      "segment": "DC",
+      "sm_count": 148,
+      "vram_gb": 191.5,
+      "l2_mib": 126.5,
+      "smem_optin_kib": 227,
+      "tdp_w": 1000.0,
+      "boost_ghz": 1.965,
+      "pcie_h2d": 56.1,
+      "pcie_d2h": 55.6,
+      "l1_cyc": 34.0,
+      "l2_ca_cyc": 267.0,
+      "dram_ca_cyc": 737.0,
+      "dram_ca_ns": 374.0,
+      "dram_cg_cyc": 562.0,
+      "dram_cg_ns": 286.0,
+      "peak_l2_gbs": 37200.0,
+      "dram_read_gbs": 7470.0,
+      "dram_copy_gbs": 6850.0,
+      "d2d_gbs": 6850.0,
+      "smem_lat_cyc": 34.0,
+      "smem_bw_bc": 115.0,
+      "mufu_ex2": 15.9,
+      "mufu_rcp": 15.9,
+      "fp64": 31.8,
+      "atomic_cyc": 521.0,
+      "tc_full": {
+        "FP16_accF32": {
+          "f_sm_c": 8192,
+          "tflops": 2188.0
+        },
+        "FP8_accF32": {
+          "f_sm_c": 16384,
+          "tflops": 3981.2
+        },
+        "NVFP4": {
+          "f_sm_c": 32768,
+          "tflops": 8023.4
+        },
+        "MXFP4": {
+          "f_sm_c": 32768,
+          "tflops": 8497.2
+        },
+        "MXFP8": {
+          "f_sm_c": 16384,
+          "tflops": 3981.2
+        }
+      },
+      "tensormap_replace_cyc": 756.3,
+      "pdl_gap_ns": -352,
+      "tma_store_gbs": 5000.0,
+      "tma_reduce_gbs": 4826.6
+    },
+    {
+      "file": "raw_b300.json",
+      "name": "NVIDIA B300 SXM6 AC",
+      "sm_arch": "sm_103a",
+      "die": "GB102/Ultra",
+      "segment": "DC",
+      "sm_count": 148,
+      "vram_gb": 287.44,
+      "l2_mib": 126.5,
+      "smem_optin_kib": 227,
+      "tdp_w": 1100.0,
+      "boost_ghz": 2.03,
+      "pcie_h2d": 57.54,
+      "pcie_d2h": 57.31,
+      "l1_cyc": 41.0,
+      "l2_ca_cyc": 491.7,
+      "dram_ca_cyc": 760.5,
+      "dram_ca_ns": 374.2,
+      "dram_cg_cyc": 311.0,
+      "dram_cg_ns": 153.0,
+      "peak_l2_gbs": 37117.7,
+      "dram_read_gbs": 6996.3,
+      "dram_copy_gbs": 6349.8,
+      "d2d_gbs": 6349.8,
+      "smem_lat_cyc": 32.01,
+      "smem_bw_bc": 91.0,
+      "mufu_ex2": 31.92,
+      "mufu_rcp": 15.94,
+      "fp64": 1.99,
+      "atomic_cyc": 616.9,
+      "tc_full": {
+        "FP16_2CTA_N256": {
+          "f_sm_c": 8190.0,
+          "tflops": 2302.6,
+          "ghz": 1.9
+        },
+        "FP8_2CTA_N256": {
+          "f_sm_c": 16381.0,
+          "tflops": 4569.4,
+          "ghz": 1.885
+        },
+        "NVFP4_K64_2CTA": {
+          "f_sm_c": 32762.0,
+          "tflops": 9215.2,
+          "ghz": 1.901
+        },
+        "MXFP4_K64_2CTA": {
+          "f_sm_c": 32761.0,
+          "tflops": 9215.8,
+          "ghz": 1.901
+        },
+        "MXFP8_K32_2CTA": {
+          "f_sm_c": 16381.0,
+          "tflops": 4513.4,
+          "ghz": 1.862
+        },
+        "FP16_TS_TMEM_A_2CTA": {
+          "f_sm_c": 8190.0,
+          "tflops": 2303.2,
+          "ghz": 1.9
+        },
+        "NVFP4_ULTRA_K96_2CTA": {
+          "f_sm_c": 49142.0,
+          "tflops": 13376.8,
+          "ghz": 1.839
+        },
+        "MXFP4_ULTRA_K96_2CTA": {
+          "f_sm_c": 49142.0,
+          "tflops": 13244.0,
+          "ghz": 1.821
+        }
+      },
+      "memory_movers": {},
+      "ex2_plus_tc_overlap": null,
+      "tensormap_replace_cyc": 297.3,
+      "pdl_chaining": {
+        "normal_gap_ns": 1024,
+        "normal_total_ns": 2176,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": -448,
+        "pdl_total_ns": 1632
+      },
+      "tma_store_gbs": 5133.8,
+      "tma_reduce_gbs": 4975.4,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_pro_6000.json",
+      "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "sm_arch": "sm_120a",
+      "die": "GB202",
+      "segment": "WS",
+      "sm_count": 188,
+      "vram_gb": 102.04,
+      "l2_mib": 128.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 600.0,
+      "boost_ghz": 2.32,
+      "pcie_h2d": 57.43,
+      "pcie_d2h": 57.31,
+      "l1_cyc": 43.0,
+      "l2_ca_cyc": 353.1,
+      "dram_ca_cyc": 795.1,
+      "dram_ca_ns": 340.9,
+      "dram_cg_cyc": 359.0,
+      "dram_cg_ns": 154.3,
+      "peak_l2_gbs": 39819.3,
+      "dram_read_gbs": 1623.0,
+      "dram_copy_gbs": 1458.8,
+      "d2d_gbs": 1458.8,
+      "smem_lat_cyc": 34.01,
+      "smem_bw_bc": 84.4,
+      "mufu_ex2": 15.97,
+      "mufu_rcp": 15.98,
+      "fp64": 1.99,
+      "atomic_cyc": 566.9,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1022.0,
+          "tflops": 439.96,
+          "ghz": 2.29
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1021.0,
+          "tflops": 439.53,
+          "ghz": 2.29
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1021.0,
+          "tflops": 439.09,
+          "ghz": 2.287
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 510.0,
+          "tflops": 218.58,
+          "ghz": 2.278
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 1989.0,
+          "tflops": 853.0,
+          "ghz": 2.281
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2042.0,
+          "tflops": 873.32,
+          "ghz": 2.275
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 2042.0,
+          "tflops": 870.11,
+          "ghz": 2.266
+        },
+        "FP6_E3M2_accF32_m16n8k32": {
+          "f_sm_c": 2042.0,
+          "tflops": 872.21,
+          "ghz": 2.272
+        },
+        "NVFP4_blk16_UE4M3_m16n8k64": {
+          "f_sm_c": 4085.0,
+          "tflops": 1747.13,
+          "ghz": 2.275
+        },
+        "MXFP4_blk32_UE8M0_m16n8k64": {
+          "f_sm_c": 4084.0,
+          "tflops": 1746.14,
+          "ghz": 2.274
+        },
+        "MXFP8_blk32_UE8M0_m16n8k32": {
+          "f_sm_c": 2042.0,
+          "tflops": 870.85,
+          "ghz": 2.269
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 145.61,
+        "ldmatrix_x4_b_per_cyc": 34.1,
+        "stmatrix_x4_trans_b_per_cyc": 63.9
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.93,
+        "tc_flops_per_cyc_sm": 582.0
+      },
+      "tensormap_replace_cyc": 396.9,
+      "pdl_chaining": {
+        "normal_gap_ns": 3392,
+        "normal_total_ns": 4352,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": -352,
+        "pdl_total_ns": 1312
+      },
+      "tma_store_gbs": 3187.2,
+      "tma_reduce_gbs": 2664.7,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_pro_5000.json",
+      "name": "NVIDIA RTX PRO 5000 Blackwell",
+      "sm_arch": "sm_120a",
+      "die": "GB202",
+      "segment": "WS",
+      "sm_count": 110,
+      "vram_gb": 50.75,
+      "l2_mib": 96.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 300.0,
+      "boost_ghz": 2.578,
+      "pcie_h2d": 28.39,
+      "pcie_d2h": 28.62,
+      "l1_cyc": 43.0,
+      "l2_ca_cyc": 360.0,
+      "dram_ca_cyc": 715.3,
+      "dram_ca_ns": 275.5,
+      "dram_cg_cyc": 366.5,
+      "dram_cg_ns": 141.7,
+      "peak_l2_gbs": 25653.2,
+      "dram_read_gbs": 1280.0,
+      "dram_copy_gbs": 1087.1,
+      "d2d_gbs": 1112.1,
+      "smem_lat_cyc": 34.01,
+      "smem_bw_bc": 83.6,
+      "mufu_ex2": 15.83,
+      "mufu_rcp": 15.83,
+      "fp64": 1.99,
+      "atomic_cyc": 546.4,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1024.0,
+          "tflops": 289.38,
+          "ghz": 2.57
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1022.0,
+          "tflops": 288.08,
+          "ghz": 2.561
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1022.0,
+          "tflops": 288.36,
+          "ghz": 2.564
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 511.0,
+          "tflops": 144.71,
+          "ghz": 2.573
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2045.0,
+          "tflops": 576.62,
+          "ghz": 2.563
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2045.0,
+          "tflops": 577.92,
+          "ghz": 2.569
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 2045.0,
+          "tflops": 578.66,
+          "ghz": 2.572
+        },
+        "FP6_E3M2_accF32_m16n8k32": {
+          "f_sm_c": 2045.0,
+          "tflops": 577.09,
+          "ghz": 2.565
+        },
+        "NVFP4_blk16_UE4M3_m16n8k64": {
+          "f_sm_c": 4090.0,
+          "tflops": 1154.17,
+          "ghz": 2.565
+        },
+        "MXFP4_blk32_UE8M0_m16n8k64": {
+          "f_sm_c": 4089.0,
+          "tflops": 1160.3,
+          "ghz": 2.579
+        },
+        "MXFP8_blk32_UE8M0_m16n8k32": {
+          "f_sm_c": 2045.0,
+          "tflops": 575.98,
+          "ghz": 2.56
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 143.2,
+        "ldmatrix_x4_b_per_cyc": 34.1,
+        "stmatrix_x4_trans_b_per_cyc": 63.9
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.93,
+        "tc_flops_per_cyc_sm": 579.0
+      },
+      "tensormap_replace_cyc": 432.4,
+      "pdl_chaining": {
+        "normal_gap_ns": 1408,
+        "normal_total_ns": 2336,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": -416,
+        "pdl_total_ns": 1280
+      },
+      "tma_store_gbs": 1882.5,
+      "tma_reduce_gbs": 1573.3,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_pro_4500.json",
+      "name": "NVIDIA RTX PRO 4500 Blackwell",
+      "sm_arch": "sm_120a",
+      "die": "GB203",
+      "segment": "WS",
+      "sm_count": 82,
+      "vram_gb": 33.73,
+      "l2_mib": 64.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 200.0,
+      "boost_ghz": 2.834,
+      "pcie_h2d": 56.56,
+      "pcie_d2h": 55.54,
+      "l1_cyc": 43.0,
+      "l2_ca_cyc": 354.7,
+      "dram_ca_cyc": 765.5,
+      "dram_ca_ns": 269.7,
+      "dram_cg_cyc": 360.9,
+      "dram_cg_ns": 127.0,
+      "peak_l2_gbs": 29433.7,
+      "dram_read_gbs": 845.5,
+      "dram_copy_gbs": 729.5,
+      "d2d_gbs": 743.2,
+      "smem_lat_cyc": 34.01,
+      "smem_bw_bc": 83.6,
+      "mufu_ex2": 15.83,
+      "mufu_rcp": 15.83,
+      "fp64": 1.99,
+      "atomic_cyc": 597.1,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1024.0,
+          "tflops": 233.37,
+          "ghz": 2.78
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1023.0,
+          "tflops": 233.61,
+          "ghz": 2.785
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1023.0,
+          "tflops": 232.76,
+          "ghz": 2.775
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 512.0,
+          "tflops": 117.73,
+          "ghz": 2.807
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 469.75,
+          "ghz": 2.8
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 469.18,
+          "ghz": 2.797
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 471.15,
+          "ghz": 2.808
+        },
+        "FP6_E3M2_accF32_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 468.6,
+          "ghz": 2.793
+        },
+        "NVFP4_blk16_UE4M3_m16n8k64": {
+          "f_sm_c": 4092.0,
+          "tflops": 931.04,
+          "ghz": 2.775
+        },
+        "MXFP4_blk32_UE8M0_m16n8k64": {
+          "f_sm_c": 4091.0,
+          "tflops": 930.55,
+          "ghz": 2.774
+        },
+        "MXFP8_blk32_UE8M0_m16n8k32": {
+          "f_sm_c": 2047.0,
+          "tflops": 461.36,
+          "ghz": 2.749
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 130.01,
+        "ldmatrix_x4_b_per_cyc": 34.1,
+        "stmatrix_x4_trans_b_per_cyc": 63.9
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.93,
+        "tc_flops_per_cyc_sm": 579.0
+      },
+      "tensormap_replace_cyc": 438.6,
+      "pdl_chaining": {
+        "normal_gap_ns": 960,
+        "normal_total_ns": 1728,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": -384,
+        "pdl_total_ns": 1248
+      },
+      "tma_store_gbs": 2104.5,
+      "tma_reduce_gbs": 1715.5,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_pro_4000.json",
+      "name": "NVIDIA RTX PRO 4000 Blackwell",
+      "sm_arch": "sm_120a",
+      "die": "GB203",
+      "segment": "WS",
+      "sm_count": 70,
+      "vram_gb": 25.19,
+      "l2_mib": 48.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 145.0,
+      "boost_ghz": 2.466,
+      "pcie_h2d": 27.84,
+      "pcie_d2h": 28.13,
+      "l1_cyc": 43.0,
+      "l2_ca_cyc": 327.0,
+      "dram_ca_cyc": 701.9,
+      "dram_ca_ns": 282.8,
+      "dram_cg_cyc": 332.3,
+      "dram_cg_ns": 133.8,
+      "peak_l2_gbs": 12099.0,
+      "dram_read_gbs": 655.5,
+      "dram_copy_gbs": 544.2,
+      "d2d_gbs": 556.2,
+      "smem_lat_cyc": 34.01,
+      "smem_bw_bc": 83.6,
+      "mufu_ex2": 15.83,
+      "mufu_rcp": 15.83,
+      "fp64": 1.99,
+      "atomic_cyc": 498.0,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1023.0,
+          "tflops": 176.2,
+          "ghz": 2.46
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 1023.0,
+          "tflops": 175.47,
+          "ghz": 2.45
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 1023.0,
+          "tflops": 175.44,
+          "ghz": 2.449
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 511.0,
+          "tflops": 87.74,
+          "ghz": 2.45
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2047.0,
+          "tflops": 351.05,
+          "ghz": 2.45
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 351.16,
+          "ghz": 2.452
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 350.57,
+          "ghz": 2.447
+        },
+        "FP6_E3M2_accF32_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 350.84,
+          "ghz": 2.45
+        },
+        "NVFP4_blk16_UE4M3_m16n8k64": {
+          "f_sm_c": 4093.0,
+          "tflops": 701.99,
+          "ghz": 2.45
+        },
+        "MXFP4_blk32_UE8M0_m16n8k64": {
+          "f_sm_c": 4092.0,
+          "tflops": 701.13,
+          "ghz": 2.448
+        },
+        "MXFP8_blk32_UE8M0_m16n8k32": {
+          "f_sm_c": 2047.0,
+          "tflops": 350.35,
+          "ghz": 2.445
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 90.57,
+        "ldmatrix_x4_b_per_cyc": 34.1,
+        "stmatrix_x4_trans_b_per_cyc": 63.9
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.66,
+        "tc_flops_per_cyc_sm": 569.0
+      },
+      "tensormap_replace_cyc": 375.7,
+      "pdl_chaining": {
+        "normal_gap_ns": 4896,
+        "normal_total_ns": 5792,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": 1664,
+        "pdl_total_ns": 2560
+      },
+      "tma_store_gbs": 1465.0,
+      "tma_reduce_gbs": 1189.5,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_5090.json",
+      "name": "NVIDIA GeForce RTX 5090",
+      "sm_arch": "sm_120a",
+      "die": "GB202",
+      "segment": "Consumer",
+      "sm_count": 170,
+      "vram_gb": 33.77,
+      "l2_mib": 96.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 575.0,
+      "boost_ghz": 2.373,
+      "pcie_h2d": 56.87,
+      "pcie_d2h": 56.57,
+      "l1_cyc": 43.0,
+      "l2_ca_cyc": 348.7,
+      "dram_ca_cyc": 718.6,
+      "dram_ca_ns": 302.3,
+      "dram_cg_cyc": 353.9,
+      "dram_cg_ns": 148.8,
+      "peak_l2_gbs": 32514.0,
+      "dram_read_gbs": 1611.2,
+      "dram_copy_gbs": 1481.6,
+      "d2d_gbs": 1506.5,
+      "smem_lat_cyc": 34.01,
+      "smem_bw_bc": 84.4,
+      "mufu_ex2": 15.98,
+      "mufu_rcp": 15.98,
+      "fp64": 1.99,
+      "atomic_cyc": 527.3,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1024.0,
+          "tflops": 412.82,
+          "ghz": 2.373
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 206.44,
+          "ghz": 2.377
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 206.67,
+          "ghz": 2.377
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 255.0,
+          "tflops": 103.22,
+          "ghz": 2.377
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 1990.0,
+          "tflops": 803.83,
+          "ghz": 2.376
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2043.0,
+          "tflops": 825.27,
+          "ghz": 2.376
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1023.0,
+          "tflops": 413.34,
+          "ghz": 2.377
+        },
+        "FP6_E3M2_accF32_m16n8k32": {
+          "f_sm_c": 1022.0,
+          "tflops": 412.94,
+          "ghz": 2.377
+        },
+        "NVFP4_blk16_UE4M3_m16n8k64": {
+          "f_sm_c": 4087.0,
+          "tflops": 1645.66,
+          "ghz": 2.368
+        },
+        "MXFP4_blk32_UE8M0_m16n8k64": {
+          "f_sm_c": 4088.0,
+          "tflops": 1649.07,
+          "ghz": 2.373
+        },
+        "MXFP8_blk32_UE8M0_m16n8k32": {
+          "f_sm_c": 2044.0,
+          "tflops": 822.22,
+          "ghz": 2.367
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 148.07,
+        "ldmatrix_x4_b_per_cyc": 34.1,
+        "stmatrix_x4_trans_b_per_cyc": 63.9
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.83,
+        "tc_flops_per_cyc_sm": 448.0
+      },
+      "tensormap_replace_cyc": 405.9,
+      "pdl_chaining": {
+        "normal_gap_ns": 4320,
+        "normal_total_ns": 5280,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": -224,
+        "pdl_total_ns": 1248
+      },
+      "tma_store_gbs": 2425.9,
+      "tma_reduce_gbs": 2118.3,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_5080.json",
+      "name": "NVIDIA GeForce RTX 5080",
+      "sm_arch": "sm_120a",
+      "die": "GB203",
+      "segment": "Consumer",
+      "sm_count": 84,
+      "vram_gb": 16.71,
+      "l2_mib": 64.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 360.0,
+      "boost_ghz": 2.847,
+      "pcie_h2d": 24.96,
+      "pcie_d2h": 21.83,
+      "l1_cyc": 43.0,
+      "l2_ca_cyc": 360.6,
+      "dram_ca_cyc": 815.7,
+      "dram_ca_ns": 286.2,
+      "dram_cg_cyc": 367.7,
+      "dram_cg_ns": 129.0,
+      "peak_l2_gbs": 25653.2,
+      "dram_read_gbs": 1008.5,
+      "dram_copy_gbs": 810.1,
+      "d2d_gbs": 820.5,
+      "smem_lat_cyc": 34.01,
+      "smem_bw_bc": 84.4,
+      "mufu_ex2": 15.98,
+      "mufu_rcp": 15.98,
+      "fp64": 1.99,
+      "atomic_cyc": 526.4,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1023.0,
+          "tflops": 242.43,
+          "ghz": 2.821
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 122.36,
+          "ghz": 2.847
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 122.2,
+          "ghz": 2.846
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 61.2,
+          "ghz": 2.848
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 1992.0,
+          "tflops": 474.41,
+          "ghz": 2.836
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2044.0,
+          "tflops": 485.02,
+          "ghz": 2.824
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1022.0,
+          "tflops": 244.52,
+          "ghz": 2.847
+        },
+        "FP6_E3M2_accF32_m16n8k32": {
+          "f_sm_c": 1023.0,
+          "tflops": 244.71,
+          "ghz": 2.847
+        },
+        "NVFP4_blk16_UE4M3_m16n8k64": {
+          "f_sm_c": 4090.0,
+          "tflops": 970.39,
+          "ghz": 2.825
+        },
+        "MXFP4_blk32_UE8M0_m16n8k64": {
+          "f_sm_c": 4088.0,
+          "tflops": 966.13,
+          "ghz": 2.813
+        },
+        "MXFP8_blk32_UE8M0_m16n8k32": {
+          "f_sm_c": 2045.0,
+          "tflops": 480.28,
+          "ghz": 2.796
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 132.0,
+        "ldmatrix_x4_b_per_cyc": 34.1,
+        "stmatrix_x4_trans_b_per_cyc": 63.9
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.82,
+        "tc_flops_per_cyc_sm": 447.0
+      },
+      "tensormap_replace_cyc": 379.9,
+      "pdl_chaining": {
+        "normal_gap_ns": 800,
+        "normal_total_ns": 1600,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": -352,
+        "pdl_total_ns": 1120
+      },
+      "tma_store_gbs": 2026.2,
+      "tma_reduce_gbs": 1685.8,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_5070_ti.json",
+      "name": "NVIDIA GeForce RTX 5070 Ti",
+      "sm_arch": "sm_120a",
+      "die": "GB203",
+      "segment": "Consumer",
+      "sm_count": 70,
+      "vram_gb": 16.65,
+      "l2_mib": 48.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 300.0,
+      "boost_ghz": 2.822,
+      "pcie_h2d": 33.59,
+      "pcie_d2h": 30.81,
+      "l1_cyc": 43.0,
+      "l2_ca_cyc": 348.7,
+      "dram_ca_cyc": 773.3,
+      "dram_ca_ns": 273.9,
+      "dram_cg_cyc": 355.1,
+      "dram_cg_ns": 125.6,
+      "peak_l2_gbs": 17439.9,
+      "dram_read_gbs": 895.2,
+      "dram_copy_gbs": 754.5,
+      "d2d_gbs": 770.0,
+      "smem_lat_cyc": 34.01,
+      "smem_bw_bc": 83.6,
+      "mufu_ex2": 15.83,
+      "mufu_rcp": 15.83,
+      "fp64": 1.99,
+      "atomic_cyc": 516.7,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1023.0,
+          "tflops": 201.63,
+          "ghz": 2.814
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 101.12,
+          "ghz": 2.826
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 100.61,
+          "ghz": 2.811
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 50.55,
+          "ghz": 2.825
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 402.13,
+          "ghz": 2.807
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 402.13,
+          "ghz": 2.807
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1023.0,
+          "tflops": 201.68,
+          "ghz": 2.817
+        },
+        "FP6_E3M2_accF32_m16n8k32": {
+          "f_sm_c": 1022.0,
+          "tflops": 201.19,
+          "ghz": 2.811
+        },
+        "NVFP4_blk16_UE4M3_m16n8k64": {
+          "f_sm_c": 4093.0,
+          "tflops": 806.24,
+          "ghz": 2.814
+        },
+        "MXFP4_blk32_UE8M0_m16n8k64": {
+          "f_sm_c": 4091.0,
+          "tflops": 803.56,
+          "ghz": 2.806
+        },
+        "MXFP8_blk32_UE8M0_m16n8k32": {
+          "f_sm_c": 2047.0,
+          "tflops": 401.71,
+          "ghz": 2.803
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 106.04,
+        "ldmatrix_x4_b_per_cyc": 34.1,
+        "stmatrix_x4_trans_b_per_cyc": 63.9
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.98,
+        "tc_flops_per_cyc_sm": 453.0
+      },
+      "tensormap_replace_cyc": 399.5,
+      "pdl_chaining": {
+        "normal_gap_ns": 2528,
+        "normal_total_ns": 3328,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": 4480,
+        "pdl_total_ns": 5376
+      },
+      "tma_store_gbs": 1511.5,
+      "tma_reduce_gbs": 1247.9,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_5070.json",
+      "name": "NVIDIA GeForce RTX 5070",
+      "sm_arch": "sm_120a",
+      "die": "GB205",
+      "segment": "Consumer",
+      "sm_count": 48,
+      "vram_gb": 12.44,
+      "l2_mib": 48.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 250.0,
+      "boost_ghz": 2.955,
+      "pcie_h2d": 56.83,
+      "pcie_d2h": 56.57,
+      "l1_cyc": 43.0,
+      "l2_ca_cyc": 338.4,
+      "dram_ca_cyc": 848.1,
+      "dram_ca_ns": 286.4,
+      "dram_cg_cyc": 343.8,
+      "dram_cg_ns": 116.1,
+      "peak_l2_gbs": 13414.6,
+      "dram_read_gbs": 651.0,
+      "dram_copy_gbs": 569.1,
+      "d2d_gbs": 578.2,
+      "smem_lat_cyc": 34.01,
+      "smem_bw_bc": 84.4,
+      "mufu_ex2": 15.98,
+      "mufu_rcp": 15.98,
+      "fp64": 1.99,
+      "atomic_cyc": 548.3,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1023.0,
+          "tflops": 145.29,
+          "ghz": 2.958
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 512.0,
+          "tflops": 72.7,
+          "ghz": 2.96
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 72.63,
+          "ghz": 2.96
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 36.36,
+          "ghz": 2.96
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 1993.0,
+          "tflops": 282.79,
+          "ghz": 2.957
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 290.52,
+          "ghz": 2.959
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1022.0,
+          "tflops": 145.23,
+          "ghz": 2.959
+        },
+        "FP6_E3M2_accF32_m16n8k32": {
+          "f_sm_c": 1023.0,
+          "tflops": 145.43,
+          "ghz": 2.961
+        },
+        "NVFP4_blk16_UE4M3_m16n8k64": {
+          "f_sm_c": 4092.0,
+          "tflops": 581.04,
+          "ghz": 2.958
+        },
+        "MXFP4_blk32_UE8M0_m16n8k64": {
+          "f_sm_c": 4091.0,
+          "tflops": 580.5,
+          "ghz": 2.956
+        },
+        "MXFP8_blk32_UE8M0_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 290.3,
+          "ghz": 2.956
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 82.37,
+        "ldmatrix_x4_b_per_cyc": 34.1,
+        "stmatrix_x4_trans_b_per_cyc": 63.9
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.82,
+        "tc_flops_per_cyc_sm": 447.0
+      },
+      "tensormap_replace_cyc": 360.3,
+      "pdl_chaining": {
+        "normal_gap_ns": 4576,
+        "normal_total_ns": 5344,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": 3776,
+        "pdl_total_ns": 4672
+      },
+      "tma_store_gbs": 1515.3,
+      "tma_reduce_gbs": 1227.5,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_5060_ti_16.json",
+      "name": "NVIDIA GeForce RTX 5060 Ti",
+      "sm_arch": "sm_120a",
+      "die": "GB206",
+      "segment": "Consumer",
+      "sm_count": 36,
+      "vram_gb": 16.62,
+      "l2_mib": 32.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 180.0,
+      "boost_ghz": 2.874,
+      "pcie_h2d": 14.21,
+      "pcie_d2h": 14.1,
+      "l1_cyc": 43.0,
+      "l2_ca_cyc": 340.4,
+      "dram_ca_cyc": 847.5,
+      "dram_ca_ns": 293.5,
+      "dram_cg_cyc": 345.7,
+      "dram_cg_ns": 119.8,
+      "peak_l2_gbs": 8004.4,
+      "dram_read_gbs": 441.9,
+      "dram_copy_gbs": 381.7,
+      "d2d_gbs": 386.8,
+      "smem_lat_cyc": 34.01,
+      "smem_bw_bc": 83.6,
+      "mufu_ex2": 15.83,
+      "mufu_rcp": 15.83,
+      "fp64": 1.99,
+      "atomic_cyc": 526.2,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1023.0,
+          "tflops": 104.5,
+          "ghz": 2.837
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 52.91,
+          "ghz": 2.875
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 52.94,
+          "ghz": 2.875
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 26.5,
+          "ghz": 2.88
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 210.43,
+          "ghz": 2.857
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 211.03,
+          "ghz": 2.865
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1023.0,
+          "tflops": 105.95,
+          "ghz": 2.878
+        },
+        "FP6_E3M2_accF32_m16n8k32": {
+          "f_sm_c": 1023.0,
+          "tflops": 106.0,
+          "ghz": 2.879
+        },
+        "NVFP4_blk16_UE4M3_m16n8k64": {
+          "f_sm_c": 4092.0,
+          "tflops": 420.33,
+          "ghz": 2.853
+        },
+        "MXFP4_blk32_UE8M0_m16n8k64": {
+          "f_sm_c": 4090.0,
+          "tflops": 419.73,
+          "ghz": 2.85
+        },
+        "MXFP8_blk32_UE8M0_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 209.75,
+          "ghz": 2.848
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 102.83,
+        "ldmatrix_x4_b_per_cyc": 34.1,
+        "stmatrix_x4_trans_b_per_cyc": 63.9
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.99,
+        "tc_flops_per_cyc_sm": 455.0
+      },
+      "tensormap_replace_cyc": 388.4,
+      "pdl_chaining": {
+        "normal_gap_ns": 5856,
+        "normal_total_ns": 6624,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": 896,
+        "pdl_total_ns": 1664
+      },
+      "tma_store_gbs": 1098.0,
+      "tma_reduce_gbs": 909.6,
+      "nvlink_p2p": null
+    },
+    {
+      "file": "raw_rtx_5060.json",
+      "name": "NVIDIA GeForce RTX 5060",
+      "sm_arch": "sm_120a",
+      "die": "GB206",
+      "segment": "Consumer",
+      "sm_count": 30,
+      "vram_gb": 8.08,
+      "l2_mib": 24.0,
+      "smem_optin_kib": 99,
+      "tdp_w": 145.0,
+      "boost_ghz": 2.809,
+      "pcie_h2d": 19.88,
+      "pcie_d2h": 16.46,
+      "l1_cyc": 43.0,
+      "l2_ca_cyc": 337.4,
+      "dram_ca_cyc": 735.1,
+      "dram_ca_ns": 260.7,
+      "dram_cg_cyc": 343.8,
+      "dram_cg_ns": 121.9,
+      "peak_l2_gbs": 7006.1,
+      "dram_read_gbs": 436.9,
+      "dram_copy_gbs": 377.3,
+      "d2d_gbs": 387.5,
+      "smem_lat_cyc": 34.01,
+      "smem_bw_bc": 83.6,
+      "mufu_ex2": 15.83,
+      "mufu_rcp": 15.83,
+      "fp64": 1.99,
+      "atomic_cyc": 516.8,
+      "tc_full": {
+        "FP16_accF16_m16n8k16": {
+          "f_sm_c": 1023.0,
+          "tflops": 86.28,
+          "ghz": 2.811
+        },
+        "FP16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 43.21,
+          "ghz": 2.818
+        },
+        "BF16_accF32_m16n8k16": {
+          "f_sm_c": 511.0,
+          "tflops": 43.21,
+          "ghz": 2.817
+        },
+        "TF32_accF32_m16n8k8": {
+          "f_sm_c": 256.0,
+          "tflops": 21.61,
+          "ghz": 2.818
+        },
+        "INT8_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 172.83,
+          "ghz": 2.816
+        },
+        "FP8_E4M3_accF16_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 172.68,
+          "ghz": 2.814
+        },
+        "FP8_E4M3_accF32_m16n8k32": {
+          "f_sm_c": 1022.0,
+          "tflops": 86.43,
+          "ghz": 2.818
+        },
+        "FP6_E3M2_accF32_m16n8k32": {
+          "f_sm_c": 1022.0,
+          "tflops": 86.42,
+          "ghz": 2.818
+        },
+        "NVFP4_blk16_UE4M3_m16n8k64": {
+          "f_sm_c": 4092.0,
+          "tflops": 344.93,
+          "ghz": 2.81
+        },
+        "MXFP4_blk32_UE8M0_m16n8k64": {
+          "f_sm_c": 4091.0,
+          "tflops": 344.62,
+          "ghz": 2.808
+        },
+        "MXFP8_blk32_UE8M0_m16n8k32": {
+          "f_sm_c": 2046.0,
+          "tflops": 172.61,
+          "ghz": 2.813
+        }
+      },
+      "memory_movers": {
+        "cp_async_16b_cyc_per_2kb": 102.65,
+        "ldmatrix_x4_b_per_cyc": 34.1,
+        "stmatrix_x4_trans_b_per_cyc": 63.9
+      },
+      "ex2_plus_tc_overlap": {
+        "ex2_ops_per_cyc_sm": 11.98,
+        "tc_flops_per_cyc_sm": 453.0
+      },
+      "tensormap_replace_cyc": 379.1,
+      "pdl_chaining": {
+        "normal_gap_ns": 2752,
+        "normal_total_ns": 3552,
+        "pdl_rc": [
+          0,
+          0
+        ],
+        "pdl_gap_ns": -352,
+        "pdl_total_ns": 1088
+      },
+      "tma_store_gbs": 805.2,
+      "tma_reduce_gbs": 648.5,
+      "nvlink_p2p": null
+    }
+  ]
+}
