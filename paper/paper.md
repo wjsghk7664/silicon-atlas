@@ -56,4 +56,12 @@ Using `Silicon Atlas`, we constructed and openly archived a 40-GPU real-silicon 
 
 These machine-readable hardware invariants directly inform roofline performance models, automated kernel autotuners, and cluster capacity estimators across heterogeneous GPU deployments.
 
+# AI usage disclosure
+
+Generative AI coding and writing assistants were used during software packaging, Python test scaffolding, documentation translation (Korean, Simplified Chinese, and Japanese), and editorial copy-editing of this manuscript. All inline-PTX CUDA microbenchmark kernels, five-second hardware health gates, real-silicon measurements across all 40 GPUs, mathematical derivations, and automated corpus verification checks were directly authored, executed on physical NVIDIA hardware, and independently verified by the human author, who takes full responsibility for all code, measurements, and scientific claims.
+
+# Acknowledgements
+
+The author thanks the open-source CUDA and systems research community for foundational roofline methodology and hardware telemetry tooling. This work was self-funded by the author with no external commercial sponsor involvement or conflicts of interest.
+
 # References
